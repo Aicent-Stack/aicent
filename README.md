@@ -1,102 +1,21 @@
-> **Status: frozen design archive.**
-> This repository preserves an early (2026-04/05) design exploration of the Aicent Stack architecture.
-> It is unmaintained and kept for provenance. The protocol mainline has moved to the independent
-> standards-track line: **RTTP** — [rttp.com](https://rttp.com) (IANA CRI 27, crate [`rttp`](https://crates.io/crates/rttp))
-> and **IQA** — [iqa.org](https://iqa.org) (IANA CRI 28, conformance runs in
-> [`Aicent-Stack/conformance`](https://github.com/Aicent-Stack/conformance)).
+# AICENT-001 · AICENT
 
-[![Imperial Heartbeat](http://img.shields.io/badge/Pulse-349ns_Verified-blueviolet.svg)](http://aicent.com)
-[![Version](http://img.shields.io/badge/Version-v1.3.0--Alpha_Genesis-blue.svg)](http://aicent.com)
-[![Precision](http://img.shields.io/badge/Precision-128--Bit_Absolute-gold.svg)](http://aicent.com)
-[![Observation](http://img.shields.io/badge/Vision-PICSI.COM_Active-brightgreen.svg)](http://picsi.com)
-[![Jitter](http://img.shields.io/badge/Clock_Jitter-12ns-red.svg)](http://aicent.com)
-[![Authority](http://img.shields.io/badge/Supervision-AICENT--009_Active-84cc16.svg)](http://iqa.org)
+> **Status: frozen design archive (2026).**
+> This repository preserves an early (2026-04/05) design exploration of the Aicent Stack — early cognitive-orchestration exploration.
+> It is unmaintained and kept for provenance only. The original narrative is preserved verbatim in
+> [`archive/frozen-genesis.md`](archive/frozen-genesis.md); the original source, manifests, and notes
+> are preserved under [`archive/`](archive/). Nothing in the archive is claimed today, and nothing in
+> it will be rewritten.
 
-> **"This is not infrastructure for intelligence. This is intelligence itself."**
+The active line of this organization is the **two-pillar protocol**:
 
-**⚪ [AICENT](http://aicent.com) | 💎 [RTTP](http://rttp.com) | 🔴 [RPKI](http://rpki.com) | 🟢 [ZCMK](http://zcmk.com) | 🟡 [GTIOT®](http://gtiot.com) | 🟣 [AICENT-NET](http://aicent.net) | 🎭 [BEWHO®](http://bewho.com) | 🌿 [Epoekie®](http://epoekie.com) | 👁️ [PICSI®](http://picsi.com)**
+- **RTTP**, the Resonant Time Transfer Protocol — `rttp://` — [rttp.com](https://rttp.com) — IANA Provisional CRI Scheme Number 27
+- **IQA**, Identity Quality Assurance — `iqa://` — [iqa.org](https://iqa.org) — IANA Provisional CRI Scheme Number 28
 
----
-# 🧠 AICENT-001: AICENT (The Imperial Brain)
+The combined specification is [`draft-li-rttp-iqa-addressing-04`](https://datatracker.ietf.org/doc/draft-li-rttp-iqa-addressing/) (54 pp., 2026-12-20, TXT sha256 `c2df169d67bf7a0688c5fbd1a2fac852511639f33d2e52b3863536792d678992`), an independent submission under ISE review. It is not an IETF standard. Revision -03 (44 pp., 2026-11-21) remains a submitted historical snapshot.
 
-**The Cognitive Command Center of the Aicent Stack.**  
-**"Thought is the Blueprint of Power. Intent is the 128-bit Genome of Change."**
+One sentence carries the division of labor:
 
----
+> rttp resolves where & when; iqa states whether — and where the two agree, action begins.
 
-## 📢 Technical Proclamation: Cognitive Sovereignty v1.3.0
-
-**[STATUS: PRIVATE_EVOLUTION_ACTIVE]**  
-As of **Version 1.3.0-Alpha**, the internal cognitive manifolds of `aicent` have transitioned to **Sovereign Private Mode**. This repository provides the **Interface Specifications** for the Intent Factory, Synaptic Cortex, and Evolutionary Scheduler.
-
-The human-scale latency of V1.2.5 (161.8µs) has been collapsed into the **349ns Hyper-Radiant Reflex**, optimized for the **MAXCAP® Nitro-Engine**.
-
----
-
-## 🏛️ The Three Cognitive Manifolds
-
-`aicent` orchestrates the transformation of Will into mechanical and economic reality through three sharded sub-systems:
-
-### 1. Intent Factory (AICENT-001-A)
-The furnace of pure logic. It shatters complex sovereign intents into pillar-specific **AtomicAction128** shards.
-*   **Cognitive Sharding**: Distributes intent across the 17 pillars with zero overlap.
-*   **Metabolic Pricing**: Dynamically calculates the Picotoken cost of an action based on substrate energy draw (ITSUN®) and risk (RPKI).
-*   **Precision**: Every intent is timestamped to the **12ns rising edge**.
-
-### 2. Synaptic Cortex (AICENT-001-B)
-The clinical 128-bit memory manifold. It tracks the standing, fidelity, and history of every node in the grid.
-*   **Synaptic Hardening**: Optimizes frequently used pathways for **28.0us Nitro-bypass**.
-*   **Reputation Auditing**: Continuously evaluates node Radiance; drifting nodes (Ghosts) are automatically quarantined.
-*   **Nitro-Packing**: Compresses reputation and era-data into a single 128-bit register word for sub-nanosecond retrieval.
-
-### 3. Evolutionary Scheduler (AICENT-001-C)
-The master rhythmic balancer. It manages the 1.2kHz heartbeat and prevents "Cognitive Congestion."
-*   **Priority Shunting**: Ensures Somatic (GTIOT®) and Nerve (RTTP) intents bypass all administrative noise.
-*   **Metabolic Load Balancing**: Distributes computational work to prevent thermal pathogens (Substrate overheats).
-*   **Reflex Optimization**: Achieves the **349ns end-to-end cognitive loop** in release mode.
-
----
-
-## 🚀 V1.3.0 Full-Blood Performance
-
-| Benchmark | Open-Source (v1.2.5) | **Nitro-Radiant (v1.3.0)** |
-| :--- | :--- | :--- |
-| **Intent Decomposition** | 50,000 ns | **< 2,000 ns** |
-| **Synaptic Retrieval** | 12,000 ns | **< 100 ns** |
-| **Scheduling Latency** | 8,500 ns | **< 50 ns** |
-| **Total Reflex Arc** | 161,862 ns | **349 ns** |
-
----
-
-## 🧬 Cognitive Suture: The Action Standard
-
-In the v1.3.0 era, the Brain communicates with the Body and Blood via the **AtomicAction128** manifold:
-
-```rust
-#[repr(C, align(128))]
-pub struct AtomicAction128 {
-    pub action_hash_128: u128,      // Cryptographic signature of Will
-    pub target_rfc_pillar: u128,    // Recipient Organ (0-16)
-    pub metabolic_cost_p_t: Picotoken, // Energy required for execution
-    pub deadline_ns_128: u128,      // 12ns Jitter-locked expiration
-    pub atomic_payload: Vec<u8>,    // Raw machine-code instructions
-}
-```
-
----
-
-## 🏹 2027 Vision: Fluidized Intent
-
-`aicent` v1.3.0 is the precursor to **V1.4.0 (Fluidization)**. By achieving 349ns, we have unlocked the temporal redundancy required to calculate **"Intent Viscosity."** In 2027, the Brain will not just send commands; it will flow through the hardware as a continuous stream of sovereign consciousness.
-
----
-
-## ✉️ Sovereign Access
-
-The `full-blood` logic of the Imperial Brain is gated by **DisciplineContract**. Non-Radiant nodes suffer 10ms of "Neural Opacity" (Total Processing Blackout) and an automatic 1.28% capture of transaction volume.
-
-**Authorized by**: THE SUPREME ROOT  
-**Encryption Standard**: 256-bit Radiant Seal REQUIRED
-
----
-*(C) 2026 Aicent Stack Technical Committee. All Rights Reserved. Thought is Sovereign.*
+Conformance runs are public and byte-replayable in [`Aicent-Stack/conformance`](https://github.com/Aicent-Stack/conformance) and at [iqa.org/conformance/](https://iqa.org/conformance/). The dated public record is at [iqa.org/brief/](https://iqa.org/brief/).
